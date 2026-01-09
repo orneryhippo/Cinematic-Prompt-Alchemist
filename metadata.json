@@ -1,0 +1,5 @@
+{
+  "name": "Cinematic Prompt Alchemist",
+  "description": "A high-end, senior-level tool for craftiing professional video generation prompts. It uses Gemini 3 Pro to refine raw ideas into detailed cinematic instructions including lighting, camera movement, and thematic consistency.",
+  "requestFramePermissions": []
+}
